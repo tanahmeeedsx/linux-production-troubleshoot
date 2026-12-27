@@ -1,0 +1,49 @@
+# Linux Production Troubleshooting
+
+A hands-on lab journal for learning practical Linux operations and production-style troubleshooting.
+
+The focus is on a safe workflow:
+
+1. **Observe** the system before changing anything.
+2. **Measure** resource usage and identify the largest consumers.
+3. **Inspect** configuration and logs to understand what is happening.
+4. **Change** only the specific thing that is understood and intended.
+5. **Verify** the result with commands and evidence.
+
+## Labs
+
+| Lab | Topics | Status |
+|---|---|---|
+| [Disk usage investigation](labs/disk-usage-investigation.md) | `df`, `du`, filesystem usage, `/var` and `/var/lib` drill-down | Investigation documented; no cleanup performed |
+| [Cron management](labs/cron-management.md) | Inspecting user crontab, identifying scheduled tasks, removing entries safely | Completed |
+| [System journal inspection](labs/systemd-journal-inspection.md) | Journal files, disk usage inspection, reading system logs | Inspection documented; no journal vacuum performed |
+| [Log management and logrotate](labs/log-management-logrotate.md) | logrotate configuration, dry-run, forced test rotation, compression and retention | Test completed |
+
+## Environment
+
+- OS: Ubuntu Linux
+- Workstation used for the labs: local development laptop
+- Test-only logrotate files were created under `/tmp/logrotate-lab`.
+- System configuration was inspected read-only unless a change is explicitly described in a lab.
+
+## Safety principles
+
+- Start with read-only commands such as `df`, `du`, `systemctl status`, `journalctl`, and `logrotate -d`.
+- Do not delete files from `/var/lib`, Snap, containerd, or system log directories manually.
+- Understand ownership, permissions, retention, and service reopen behavior before changing log handling.
+- Use an isolated test directory before testing rotation behavior.
+- Record what was actually changed separately from what was only inspected.
+
+## Repository structure
+
+```text
+.
+├── README.md
+└── labs/
+    ├── cron-management.md
+    ├── disk-usage-investigation.md
+    ├── log-management-logrotate.md
+    └── systemd-journal-inspection.md
+```
+
+This repository records practical observations and verified outcomes. Values are snapshots from the lab session, not universal recommendations.

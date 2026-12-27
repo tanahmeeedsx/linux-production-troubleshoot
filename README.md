@@ -17,6 +17,7 @@ The focus is on a safe workflow:
 | [Disk usage investigation](labs/disk-usage-investigation.md) | `df`, `du`, filesystem usage, `/var` and `/var/lib` drill-down | Investigation documented; no cleanup performed |
 | [Cron management](labs/cron-management.md) | Inspecting user crontab, identifying scheduled tasks, removing entries safely | Completed |
 | [System journal inspection](labs/systemd-journal-inspection.md) | Journal files, disk usage inspection, reading system logs | Inspection documented; no journal vacuum performed |
+| [System journal investigation](labs/system-journal-investigation.md) | Boot history, priority/time/PID filtering, Bluetooth and GNOME Keyring log correlation | Investigation documented; no speculative fixes applied |
 | [Log management and logrotate](labs/log-management-logrotate.md) | logrotate configuration, dry-run, forced test rotation, compression and retention | Test completed |
 
 ## Environment

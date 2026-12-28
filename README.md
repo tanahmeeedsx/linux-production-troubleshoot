@@ -19,6 +19,7 @@ The focus is on a safe workflow:
 | [System journal inspection](labs/systemd-journal-inspection.md) | Journal files, disk usage inspection, reading system logs | Inspection documented; no journal vacuum performed |
 | [System journal investigation](labs/system-journal-investigation.md) | Boot history, priority/time/PID filtering, Bluetooth and GNOME Keyring log correlation | Investigation documented; no speculative fixes applied |
 | [Log management and logrotate](labs/log-management-logrotate.md) | logrotate configuration, dry-run, forced test rotation, compression and retention | Test completed |
+| [Nginx service investigation](labs/nginx-service-investigation.md) | systemd status, journal logs, listening sockets, HTTP checks, configuration and access/error logs | Healthy service verified; no changes performed |
 
 ## Environment
 
@@ -44,6 +45,8 @@ The focus is on a safe workflow:
     ├── cron-management.md
     ├── disk-usage-investigation.md
     ├── log-management-logrotate.md
+    ├── nginx-service-investigation.md
+    ├── system-journal-investigation.md
     └── systemd-journal-inspection.md
 ```
 

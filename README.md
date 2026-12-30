@@ -21,6 +21,7 @@ The focus is on a safe workflow:
 | [Log management and logrotate](labs/log-management-logrotate.md) | logrotate configuration, dry-run, forced test rotation, compression and retention | Test completed |
 | [Nginx service investigation](labs/nginx-service-investigation.md) | systemd status, journal logs, listening sockets, HTTP checks, configuration and access/error logs | Healthy service verified; no changes performed |
 | [Nginx failure simulation and recovery](labs/nginx-failure-simulation-recovery.md) | Controlled invalid-port configuration, `nginx -t`, backup restoration and HTTP verification | Failure reproduced and recovered; no reload/restart or downtime |
+| [Process and resource troubleshooting](labs/process-resource-troubleshooting.md) | Process trees, systemd services, CPU, RAM, swap, PSI, OOM journal checks and disk I/O | Investigation documented; no active resource incident found; Jenkins stopped and disabled |
 
 ## Environment
 
@@ -48,6 +49,7 @@ The focus is on a safe workflow:
     ├── log-management-logrotate.md
     ├── nginx-failure-simulation-recovery.md
     ├── nginx-service-investigation.md
+    ├── process-resource-troubleshooting.md
     ├── system-journal-investigation.md
     └── systemd-journal-inspection.md
 ```

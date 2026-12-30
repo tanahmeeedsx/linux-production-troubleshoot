@@ -22,6 +22,7 @@ The focus is on a safe workflow:
 | [Nginx service investigation](labs/nginx-service-investigation.md) | systemd status, journal logs, listening sockets, HTTP checks, configuration and access/error logs | Healthy service verified; no changes performed |
 | [Nginx failure simulation and recovery](labs/nginx-failure-simulation-recovery.md) | Controlled invalid-port configuration, `nginx -t`, backup restoration and HTTP verification | Failure reproduced and recovered; no reload/restart or downtime |
 | [Process and resource troubleshooting](labs/process-resource-troubleshooting.md) | Process trees, systemd services, CPU, RAM, swap, PSI, OOM journal checks and disk I/O | Investigation documented; no active resource incident found; Jenkins stopped and disabled |
+| [Network troubleshooting](labs/network-troubleshooting.md) | Interfaces, routing, DNS, resolver cache, sockets, firewall, tracepath, MTR, HTTPS timing and SSH exposure | Investigation documented; no active connectivity failure found; no network or firewall changes |
 
 ## Environment
 
@@ -47,6 +48,7 @@ The focus is on a safe workflow:
     ├── cron-management.md
     ├── disk-usage-investigation.md
     ├── log-management-logrotate.md
+    ├── network-troubleshooting.md
     ├── nginx-failure-simulation-recovery.md
     ├── nginx-service-investigation.md
     ├── process-resource-troubleshooting.md

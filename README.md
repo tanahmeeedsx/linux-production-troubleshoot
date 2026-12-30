@@ -23,6 +23,16 @@ The focus is on a safe workflow:
 | [Nginx failure simulation and recovery](labs/nginx-failure-simulation-recovery.md) | Controlled invalid-port configuration, `nginx -t`, backup restoration and HTTP verification | Failure reproduced and recovered; no reload/restart or downtime |
 | [Process and resource troubleshooting](labs/process-resource-troubleshooting.md) | Process trees, systemd services, CPU, RAM, swap, PSI, OOM journal checks and disk I/O | Investigation documented; no active resource incident found; Jenkins stopped and disabled |
 | [Network troubleshooting](labs/network-troubleshooting.md) | Interfaces, routing, DNS, resolver cache, sockets, firewall, tracepath, MTR, HTTPS timing and SSH exposure | Investigation documented; no active connectivity failure found; no network or firewall changes |
+| [SSH troubleshooting](labs/ssh-troubleshooting.md) | SSH service, journal, configuration syntax, authentication policy and listening sockets | Service and configuration checks passed; no changes |
+| [Firewall troubleshooting](labs/firewall-troubleshooting.md) | UFW state, listening sockets, host INPUT policy and Docker packet-filter rules | Read-only inspection completed; UFW filtering inactive |
+| [Disk and filesystem recovery](labs/disk-filesystem-recovery.md) | Filesystem capacity, inode usage, block devices and mount state | Capacity healthy; no repair required |
+| [systemd failure recovery](labs/systemd-failure-recovery.md) | Failed units and overall system state | Zero failed units; system state running |
+| [User and permission issues](labs/user-permission-issues.md) | User identity, group membership and account-file permissions | Permissions checked; no changes |
+| [Package management](labs/package-management.md) | Pending updates, dpkg audit and APT dependency validation | Package database clean; dependencies valid; updates not installed |
+| [Boot troubleshooting](labs/boot-troubleshooting.md) | Current-boot journal errors and boot-time measurement | Graphical target reached in 22.633 seconds; no boot changes |
+| [Backup and recovery readiness](labs/backup-recovery.md) | Common backup paths and scheduled backup timers | Limited checks completed; no personal/system backup identified |
+| [Production incident simulation](labs/production-incident-simulation.md) | Nginx service check and local HTTP response validation | Incident not reproduced; HTTP 200 verified |
+| [Production readiness audit](labs/production-readiness-audit.md) | Uptime, load, memory, swap, root disk and failed units | Basic health audit completed; monitor memory/swap |
 
 ## Environment
 
@@ -49,6 +59,16 @@ The focus is on a safe workflow:
     ├── disk-usage-investigation.md
     ├── log-management-logrotate.md
     ├── network-troubleshooting.md
+    ├── ssh-troubleshooting.md
+    ├── firewall-troubleshooting.md
+    ├── disk-filesystem-recovery.md
+    ├── systemd-failure-recovery.md
+    ├── user-permission-issues.md
+    ├── package-management.md
+    ├── boot-troubleshooting.md
+    ├── backup-recovery.md
+    ├── production-incident-simulation.md
+    ├── production-readiness-audit.md
     ├── nginx-failure-simulation-recovery.md
     ├── nginx-service-investigation.md
     ├── process-resource-troubleshooting.md

@@ -164,3 +164,10 @@ No active CPU, memory, or disk I/O resource incident was identified during this 
 6. Stop/disable services only when their operational role is understood; disabling affects startup behavior, not removal of service data.
 
 **Limitations:** This was a point-in-time workstation investigation, not a long-duration production performance test. Historical peaks, other boots' OOM events, and intermittent incidents were outside the scope of the captured evidence.
+
+## Troubleshooting takeaways
+
+- A single CPU or memory snapshot is not enough to establish a sustained resource incident; compare trends and correlate with service activity.
+- Distinguish a process from its systemd unit and inspect its parent/process tree before taking action.
+- Check memory availability, swap activity, pressure-stall information, and OOM logs together rather than treating swap usage alone as proof of memory exhaustion.
+- Identify the owner and purpose of a service before stopping or disabling it.

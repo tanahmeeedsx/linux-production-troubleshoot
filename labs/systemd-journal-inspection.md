@@ -41,3 +41,10 @@ sudo journalctl -f
 ## Next investigation
 
 Use `sudo journalctl -p err -b` to inspect current-boot errors, then correlate messages with the affected service and timestamps. Do not treat every warning or notice as an incident without context.
+
+## Troubleshooting takeaways
+
+- Use `journalctl --disk-usage` for the journal's aggregate footprint and `du` when individual files or directories need investigation.
+- A large journal file is not automatically a fault; correlate size with retention policy and available filesystem space.
+- Prefer inspecting retention settings and running a dry/controlled plan before any vacuum operation.
+- This session was inspection-only, so no journal data was removed.

@@ -198,3 +198,11 @@ None. All investigation commands were read-only. No process was killed, no firew
 - Docker's FORWARD policy is distinct from the host INPUT policy.
 - Listening on all interfaces is not the same as proving public Internet reachability.
 - Verify effective SSH authentication settings rather than assuming them from a config file.
+
+## Troubleshooting takeaways
+
+- Separate link/address/route checks from DNS and application-layer tests; success at one layer does not guarantee success at another.
+- ICMP echo may be filtered or rate-limited. Confirm reachability with the actual protocol and port the application needs.
+- A traceroute hop that does not reply is not necessarily a broken path if later hops and the destination respond.
+- Review listening addresses and firewall policy together: loopback-only services have a different exposure profile from services bound to all interfaces.
+- Keep firewall changes out of an investigation until the required traffic and current policy are understood.

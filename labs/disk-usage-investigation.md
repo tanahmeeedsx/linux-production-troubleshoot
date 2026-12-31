@@ -77,3 +77,10 @@ Observed: `snaps` 8.7G, `cache` 1.3G, `seed` 1.1G. The Snap listing included dis
 - `du -xhd1 PATH`: one-level directory usage, staying on the same filesystem.
 - `sort -h`: sort human-readable sizes.
 - `2>/dev/null`: suppress permission/noise messages during inspection.
+
+## Troubleshooting takeaways
+
+- Compare filesystem-level usage (`df`) with directory-level usage (`du`); they answer different questions and can differ when files are deleted but still held open.
+- Use `du -x` to stay on the same filesystem and avoid counting mounted volumes as part of the root filesystem.
+- Drill down one directory at a time. Large Snap and containerd directories should be investigated with their own retention and cleanup tools, not by manually deleting files under `/var/lib`.
+- The observed 40% root usage did not justify emergency cleanup.

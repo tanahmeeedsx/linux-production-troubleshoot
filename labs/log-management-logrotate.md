@@ -183,3 +183,10 @@ Four forced rotations left exactly three compressed archives, matching `rotate 3
 - Inspect configuration with `logrotate -d` before applying changes.
 - Service-specific `postrotate` handling matters because a process may need to reopen its log file.
 - Do not casually force rotation against production logs; use an isolated test directory and separate state file.
+
+## Troubleshooting takeaways
+
+- The global logrotate policy supplies defaults, while a service-specific file can override rotation frequency, retention, compression, and ownership.
+- Use `logrotate -d` to inspect the planned actions without rotating logs.
+- Test rotation behavior in an isolated directory before touching production logs.
+- Compression and delayed compression affect when rotated files become compressed; verify the actual files after a test rather than relying only on configuration text.

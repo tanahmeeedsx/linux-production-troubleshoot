@@ -77,3 +77,33 @@ The focus is on a safe workflow:
 ```
 
 This repository records practical observations and verified outcomes. Values are snapshots from the lab session, not universal recommendations.
+
+
+## Additional diagnostic labs
+
+The following focused exercises extend the original workstation investigations with repeatable checks and evidence collection:
+
+- [DNS resolution diagnostics](labs/dns-resolution-diagnostics.md)
+- [TCP port connectivity](labs/tcp-port-connectivity.md)
+- [NTP time synchronization](labs/ntp-time-synchronization.md)
+- [Permissions and umask](labs/permissions-umask.md)
+- [ACL inspection](labs/acl-inspection.md)
+- [Inode capacity monitoring](labs/inode-capacity-monitoring.md)
+- [Open file descriptors](labs/open-file-descriptors.md)
+- [Disk I/O latency](labs/disk-io-latency.md)
+- [Kernel log investigation](labs/kernel-log-investigation.md)
+- [Service dependency analysis](labs/service-dependency-analysis.md)
+- [Log correlation](labs/log-correlation.md)
+- [Process signals](labs/process-signals.md)
+- [Zombie process investigation](labs/zombie-process-investigation.md)
+- [Swap usage investigation](labs/swap-usage-investigation.md)
+- [CPU run queue analysis](labs/cpu-run-queue-analysis.md)
+- [Mount options audit](labs/mount-options-audit.md)
+- [Package repository diagnostics](labs/package-repository-diagnostics.md)
+- [Unattended upgrades audit](labs/unattended-upgrades-audit.md)
+- [sudo privilege audit](labs/sudo-privilege-audit.md)
+- [SSH host key verification](labs/ssh-host-key-verification.md)
+
+## Production runbooks
+
+See the [production runbook index](runbooks/README.md) for incident-oriented procedures covering service failures, networking, storage, TLS, kernel events, backups, and recovery.

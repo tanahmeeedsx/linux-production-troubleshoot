@@ -169,3 +169,10 @@ The only observed HTTP issue was `404` for `/favicon.ico`, a non-critical missin
 ## Changes made
 
 None. This was a read-only investigation; no service restart, configuration edit, or log cleanup was needed.
+
+## Troubleshooting takeaways
+
+- A running systemd unit is only one health signal; verify the listening socket and make a real HTTP request as well.
+- Read the service journal and Nginx access/error logs together to correlate startup events with request behavior.
+- Inspect the effective configuration and document root before changing site files.
+- Keep investigation read-only until evidence points to a specific fault.

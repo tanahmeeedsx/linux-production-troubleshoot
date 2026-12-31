@@ -89,3 +89,10 @@ No connected devices were listed at the time of investigation. This only describ
 3. Treat priority as a filtering aid, not a complete severity assessment.
 4. Separate historical events from the current system state.
 5. Record uncertainty and avoid speculative fixes. Reproduce the issue and collect fresh logs if it recurs.
+
+## Troubleshooting takeaways
+
+- Narrow journal searches by boot, time window, priority, and unit/process before interpreting a message.
+- Treat priority labels as a filter, not a root-cause verdict; recurring Bluetooth disconnect messages may be transient device events.
+- Correlate an error with service state and user-visible impact before attempting a fix.
+- Record the exact time range and command used so another operator can reproduce the investigation.

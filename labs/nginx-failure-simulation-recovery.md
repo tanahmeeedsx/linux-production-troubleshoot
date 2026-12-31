@@ -157,3 +157,10 @@ This was consistent with the fact that no reload or restart was attempted and th
 ## Changes made
 
 The default site's configuration was temporarily changed to contain an invalid port, then restored from the verified backup. Nginx was not reloaded or restarted. No other service or system configuration was changed.
+
+## Troubleshooting takeaways
+
+- Validate configuration with `nginx -t` before any reload; a syntax check is a low-risk gate against applying a broken configuration.
+- Preserve a known-good copy before an intentional failure simulation, and verify that the copy is a regular file when the source path is a symlink.
+- Do not reload or restart a service while its configuration is deliberately invalid.
+- After restoring the configuration, validate it again and confirm the HTTP endpoint responds; recovery is not complete until behavior is verified.
